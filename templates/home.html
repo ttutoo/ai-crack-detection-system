@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crack Detection</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/styles.css?v=8">
+</head>
+<body>
+    {% include 'navbar.html' %}
+
+    <!-- Hero / Intro -->
+    <div class="container">
+        <h1>AI-Powered crack detection system</h1>
+        <p>Upload an image to check if it contains cracks.</p>
+        <a href="/predict" class="btn">Go to Predict</a>
+    </div>
+
+    <!-- White info section (cards) -->
+    <section class="white-section">
+        <div class="white-inner">
+            <!-- Card 1: AI model overview -->
+            <div class="info-card">
+                <h3>AI-Powered crack detection model</h3>
+                <p>
+                    Our application uses a Convolutional Neural Network (CNN) trained on over
+                    <strong>30,000 pavement images</strong> to automatically detect surface cracks.
+                    With an accuracy rate above <strong>93%</strong>, it helps engineers and inspectors
+                    identify structural issues quickly and efficiently.
+                </p>
+            </div>
+
+            <!-- Card 2: How it works (3 steps) -->
+            <div class="info-card">
+                <h3>How it works</h3>
+                <ul class="steps">
+                    <li><strong>1. Upload:</strong> Submit a photo of pavement or surface.</li>
+                    <li><strong>2. Analyze:</strong> The CNN analyzes the image for crack patterns.</li>
+                    <li><strong>3. Report:</strong> Get a fast prediction and confidence score.</li>
+                </ul>
+            </div>
+
+            <!-- Card 3: Benefits / CTA -->
+            <div class="info-card">
+                <h3>Benefits</h3>
+                <p>
+                    Speed up inspections, reduce manual errors, and prioritize maintenance work.
+                    <br><a href="/predict" class="btn small">Try the Model</a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
