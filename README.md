@@ -1,5 +1,5 @@
 
-# 🧱 Crack Detection Web Application
+# 🧱 AI-Powered crack detection system
 
 ## 🩺 Overview  
 A lightweight **web application for detecting road surface cracks** using a CNN model.  
