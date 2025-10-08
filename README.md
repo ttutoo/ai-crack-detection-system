@@ -95,8 +95,3 @@ Additional features include **logging**, **CORS support**, and **error handling*
 ├── 📄 requirements.txt
 └── 📄 server.py
 ```
-
-## 💬 Author
-
-**Tô Thi Thanh Tú**
-📧 Contact: [GitHub Profile](https://github.com/ttutoo)
