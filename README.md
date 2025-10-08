@@ -94,16 +94,6 @@ Additional features include **logging**, **CORS support**, and **error handling*
 └── 📄 server.py
 ```
 
-
-## 🧠 Troubleshooting
-
-| Issue                      | Solution                                                                |
-| :------------------------- | :---------------------------------------------------------------------- |
-| **Shape Mismatch Error**   | Ensure images are resized to `(240, 240)` in `predictor.py`             |
-| **Prediction not working** | Verify `cnn_crack_detection_model.h5` exists in `models/weights/`       |
-| **Debugging needed**       | Check `logs/http.log` for input shape, request data, and error messages |
-
-
 ## 💬 Author
 
 **Tô Thi Thanh Tú**
