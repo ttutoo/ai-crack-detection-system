@@ -1,58 +1,110 @@
-Crack Detection Web Application
-Overview
-A web application for detecting cracks on road surfaces using a pre-trained CNN model. Built with FastAPI (backend) and HTML/CSS/JavaScript (frontend), it allows users to upload road images and receive predictions ("Cracked" or "Not Cracked") with confidence scores. The model achieves ~95% accuracy on the test set. Features include logging, CORS support, and error handling.
-Features
 
-Upload road images via web interface for instant crack detection.
-FastAPI backend with /predict endpoint for image processing.
-Simple frontend with image preview and result display.
-Logs HTTP requests and predictions in logs/http.log.
+# 🧱 Crack Detection Web Application
 
-Technologies
+## 🩺 Overview  
+A lightweight **web application for detecting road surface cracks** using a **pre-trained CNN model**.  
+Built with **FastAPI** (backend) and **HTML/CSS/JavaScript** (frontend), the app allows users to upload road images and instantly receive predictions:  
+> ✅ **"Not Cracked"** or ❌ **"Cracked"**, along with a confidence score.
 
-Backend: FastAPI, Uvicorn, Python 3.11
-Machine Learning: TensorFlow, Keras, OpenCV, NumPy
-Frontend: HTML, CSS, JavaScript, Jinja2
+The model achieves approximately **92.77% accuracy** on the test dataset.  
+Additional features include **logging**, **CORS support**, and **error handling** for a smooth user experience.
 
-Installation
-Prerequisites
 
-Python 3.11+
-pip package manager
+## 🚀 Features
 
-Usage
+- 🖼️ Upload road surface images for instant crack detection  
+- ⚙️ FastAPI backend with `/predict` endpoint for model inference  
+- 💻 Clean and simple frontend with image preview & prediction display  
+- 📜 Request and prediction logging in `logs/http.log`  
 
-Open http://localhost:8000 for the home page or http://localhost:8000/predict to upload an image.
-Upload a road image (JPEG/PNG) and view the prediction ("Cracked" or "Not Cracked") with confidence score.
-Check logs/http.log for details (e.g., Prediction result: Cracked with confidence 0.85).
 
-Project Structure
-road-crack-detection-using-cnn/
-├── config/
-│   ├── app_cfg.py          # FastAPI configuration
-│   ├── logging_cfg.py      # Logging configuration
-├── logs/
-│   ├── http.log            # HTTP and prediction logs
-├── models/
-│   ├── predictor.py        # Model loading and prediction
+## 🧩 Technologies
+
+| Layer | Tools / Libraries |
+|:------|:------------------|
+| **Backend** | FastAPI, Uvicorn, Python 3.11 |
+| **Machine Learning** | TensorFlow, Keras, OpenCV, NumPy |
+| **Frontend** | HTML, CSS, JavaScript, Jinja2 |
+
+
+## 🛠️ Installation
+
+### **Prerequisites**
+- Python **3.11+**  
+- `pip` package manager  
+
+
+## 💡 Usage
+
+1. Open the app in your browser:
+
+   * **Home:** [http://localhost:8000](http://localhost:8000)
+   * **Prediction:** [http://localhost:8000/predict](http://localhost:8000/predict)
+
+2. Upload a road image (`.jpg` or `.png`)
+
+3. View the prediction result:
+
+   ```
+   Prediction: Cracked  
+   Confidence: 0.85
+   ```
+
+4. Check logs for more details:
+
+   ```
+   logs/http.log
+   ```
+
+## 📁 Project Structure
+
+```
+📦 ai-crack-detection-system/
+├── 📁 config/
+│   ├── __init__.py
+│   ├── app_cfg.py
+│   └── logging_cfg.py
+├── 📁 logs/
+│   └── http.log
+├── 📁 middleware/
+│   ├── __init__.py
+│   ├── cors.py
+│   └── http.py
+├── 📁 models/
 │   ├── weights/
-│   │   ├── crack_detection_model.h5  # Pre-trained model
-├── routes/
-│   ├── base.py             # Home page endpoint
-│   ├── predict_route.py    # Prediction endpoint
-├── static/
-│   ├── css/styles.css      # Frontend styling
-│   ├── js/scripts.js       # Image preview script
-├── templates/
-│   ├── home.html           # Home page
-│   ├── predict.html        # Prediction page
-├── app.py                  # FastAPI setup
-├── server.py               # Uvicorn server
-├── requirements.txt        # Dependencies
-├── README.md               # This file
+│   │   └── cnn_crack_detection_model.h5
+│   └── predictor.py
+├── 📁 routes/
+│   ├── base.py
+│   └── predict_route.py
+├── 📁 schemas/
+│   ├── __init__.py
+│   └── predict.py
+├── 📁 static/
+│   └── styles.css
+├── 📁 templates/
+│   ├── home.html
+│   ├── navbar.html
+│   └── predict.html
+├── 📁 utils/
+│   ├── __init__.py
+│   └── logger.py
+├── 📄 app.py
+├── 📄 requirements.txt
+└── 📄 server.py
+```
 
-Troubleshooting
 
-Shape Mismatch Error: Ensure predictor.py resizes images to (240, 240).
-Prediction Issues: Verify crack_detection_model.h5 is in models/weights/.
-Logs: Check logs/http.log for debugging (e.g., input shape, errors).
+## 🧠 Troubleshooting
+
+| Issue                      | Solution                                                                |
+| :------------------------- | :---------------------------------------------------------------------- |
+| **Shape Mismatch Error**   | Ensure images are resized to `(240, 240)` in `predictor.py`             |
+| **Prediction not working** | Verify `cnn_crack_detection_model.h5` exists in `models/weights/`       |
+| **Debugging needed**       | Check `logs/http.log` for input shape, request data, and error messages |
+
+
+## 💬 Author
+
+**Tô Thi Thanh Tú**
+📧 Contact: [GitHub Profile](https://github.com/ttutoo)
