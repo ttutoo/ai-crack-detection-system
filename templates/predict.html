@@ -1,216 +1,213 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Crack Detection System</title>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/static/styles.css?v=11">
-    <style>
-        body {
-            background-color: #ffffff;
-            font-family: 'Montserrat', sans-serif;
-            padding-top: 120px; /* tránh che bởi navbar */
-        }
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Crack Detection</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css?v=24">
+  <style>
+    body {
+      background-color: #ffffff; /* nền trắng toàn trang */
+      font-family: 'Montserrat', sans-serif;
+    }
 
-        .predict-container {
-            display: flex;
-            justify-content: center;
-            align-items: flex-start;
-            gap: 60px;
-            max-width: 1000px;
-            margin: 0 auto;
-            padding: 40px 20px;
-        }
+    /* container chính */
+    .predict-wrapper {
+      max-width: 900px;
+      margin: 120px auto 60px;
+      padding: 40px 36px;
+      background-color: #FFFFFF; /* màu trắng */
+      border-radius: 16px;
+      box-shadow: 0 12px 32px rgba(6, 24, 39, 0.15); /* đổ bóng đẹp */
+      border: 1px solid rgba(16, 24, 40, 0.08); /* viền mờ */
+    }
 
-        .column {
-            flex: 1;
-            background-color: #f9f9f9;
-            border-radius: 15px;
-            padding: 30px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-            text-align: center;
-        }
+    .predict-header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .predict-header h1 {
+      font-size: 28px;
+      color: #1A2A2A;
+      margin-bottom: 6px;
+      font-weight: 700;
+    }
+    .predict-header p {
+      color: #334155;
+      font-size: 15px;
+      margin: 0;
+    }
 
-        .column h2 {
-            color: #1A2A2A;
-            margin-bottom: 20px;
-            font-size: 1.4rem;
-        }
+    /* nút chọn và dự đoán */
+    .control-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      max-width: 280px;
+      padding: 14px 22px;
+      background-color: #D2691E;
+      border: 2px solid #D2691E;
+      color: #F5F5F5;
+      font-weight: 700;
+      font-size: 18px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all .18s ease;
+      margin: 0 auto; /* Căn giữa */
+    }
+    .control-btn:hover {
+      background-color: #F28C38;
+      transform: translateY(-3px);
+      color: white;
+    }
 
-        .custom-file-upload, .btn {
-            display: inline-block;
-            padding: 18px 50px;
-            background-color: #D2691E; /* cam */
-            color: #D3D3D3;
-            text-decoration: none;
-            border-radius: 0px;
-            font-weight: 700;
-            font-size: 20px;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            border: 2px solid #D2691E;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            width: 80%;
-            margin-top: 10px;
-        }
+    input[type="file"] { display: none; }
 
-        .custom-file-upload:hover, .btn:hover {
-            background-color: #F28C38;
-            color: #FFFFFF;
-            transform: scale(1.03);
-        }
+    .btn-wrapper {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+    }
 
-        input[type="file"] {
-            display: none;
-        }
+    /* preview ảnh */
+    .preview-wrap {
+      display: flex;
+      justify-content: center;
+      margin-top: 24px;
+    }
 
-        .image-preview {
-            margin-top: 25px;
-            border-radius: 12px;
-            max-width: 100%;
-            height: auto;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-            display: none;
-        }
+    #preview {
+      max-width: 720px;
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(6,24,39,0.08);
+      display: none;
+    }
 
-        .result-box {
-            background-color: #ffffff;
-            border-radius: 12px;
-            padding: 20px;
-            margin-top: 25px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-        }
+    /* kết quả */
+    #result {
+      margin-top: 24px;
+      display: flex;
+      justify-content: center;
+    }
 
-        .result-box h3 {
-            color: #1A2A2A;
-            margin-bottom: 8px;
-        }
+    .result-content {
+      width: 100%;
+      max-width: 720px;
+      text-align: center;
+      color: #0F1724;
+      font-weight: 600;
+      margin: 0 auto; /* Căn giữa nội dung */
+    }
 
-        .result-box p {
-            color: #1A2A2A;
-            font-weight: 600;
-        }
+    .file-info {
+      text-align: center;
+      margin: 20px 0;
+    }
 
-        @media (max-width: 900px) {
-            .predict-container {
-                flex-direction: column;
-                align-items: center;
-            }
-            .column {
-                width: 100%;
-                max-width: 500px;
-            }
-        }
-    </style>
+    .file-info p {
+      color: #334155;
+      font-size: 16px;
+      font-weight: 500;
+      margin: 0;
+      padding: 10px 15px;
+      background-color: rgba(255, 255, 255, 0.8);
+      border-radius: 8px;
+      display: inline-block;
+      border: 1px solid rgba(16, 24, 40, 0.1);
+    }
+
+    @media (max-width: 720px) {
+      .predict-wrapper {
+        margin: 90px 16px 40px;
+        padding: 24px;
+      }
+      .control-btn { font-size: 16px; padding: 12px; }
+    }
+  </style>
 </head>
 <body>
-    {% include 'navbar.html' %}
+  {% include 'navbar.html' %}
 
-    <div class="predict-container">
-        <!-- Bên trái: upload + hiển thị ảnh -->
-        <div class="column">
-            <h2>Choose an Image</h2>
-            <form id="uploadForm" enctype="multipart/form-data">
-                <label for="file" class="custom-file-upload">Select Image</label>
-                <input type="file" id="file" name="file" accept="image/*" required>
-            </form>
-            <img id="preview" class="image-preview" alt="Preview will appear here">
-        </div>
-
-        <!-- Bên phải: Predict + kết quả -->
-        <div class="column">
-            <h2>Crack Detection Result</h2>
-            <form action="/predict" method="post" enctype="multipart/form-data" id="predictForm">
-                <input type="hidden" id="hiddenFile" name="file">
-                <button type="submit" class="btn">Predict</button>
-            </form>
-
-            {% if result %}
-            <div class="result-box">
-                <h3>🟢 Result:</h3>
-                <p>{{ result }}</p>
-            </div>
-            {% endif %}
-
-            {% if error %}
-            <div class="result-box">
-                <h3>🔴 Error:</h3>
-                <p>{{ error }}</p>
-            </div>
-            {% endif %}
-        </div>
+  <div class="predict-wrapper">
+    <div class="predict-header">
+      <h1>AI-Powered crack detection</h1>
+      <p>Upload a road image to detect cracks automatically.</p>
     </div>
 
-    <script>
-        // ✅ Lấy các phần tử HTML
-        const fileInput = document.getElementById('file');
-        const preview = document.getElementById('preview');
-        const predictForm = document.getElementById('predictForm');
-    
-        // ✅ Xử lý hiển thị ảnh xem trước
-        fileInput.addEventListener('change', function () {
-            const file = this.files[0];
-            if (file) {
-                const reader = new FileReader();
-                reader.onload = function (e) {
-                    preview.src = e.target.result;
-                    preview.style.display = 'block';
-                };
-                reader.readAsDataURL(file);
-            } else {
-                preview.style.display = 'none';
-            }
-        });
-    
-        // ✅ Gửi file thật bằng fetch khi nhấn Predict
-        predictForm.addEventListener('submit', async function (e) {
-            e.preventDefault(); // chặn form submit mặc định
-    
-            const file = fileInput.files[0];
-            if (!file) {
-                alert('Please select an image first!');
-                return;
-            }
-    
-            // Tạo formData và thêm file
-            const formData = new FormData();
-            formData.append('file', file);
-    
-            // Gửi request đến backend
-            try {
-                const response = await fetch('/predict', {
-                    method: 'POST',
-                    body: formData
-                });
-    
-                // Parse kết quả JSON
-                const data = await response.json();
-    
-                // Hiển thị kết quả trong HTML
-                let resultHTML = '';
-                if (data.result) {
-                    resultHTML = `
-                        <div class="result-box">
-                            <h3>🟢 Result:</h3>
-                            <p>${data.result}</p>
-                        </div>
-                    `;
-                } else if (data.error) {
-                    resultHTML = `
-                        <div class="result-box">
-                            <h3>🔴 Error:</h3>
-                            <p>${data.error}</p>
-                        </div>
-                    `;
-                }
-    
-                // Chèn kết quả vào cột bên phải
-                predictForm.insertAdjacentHTML('afterend', resultHTML);
-            } catch (err) {
-                alert('❌ Error: ' + err.message);
-            }
-        });
-    </script>
-    
+    <!-- Step 1: Upload form -->
+    <form action="/predict" method="post" enctype="multipart/form-data" id="predictForm">
+      <!-- File input (ẩn) -->
+      <input type="file" id="file" name="file" accept="image/*" required>
+
+      <!-- Step 1: Select Image Button -->
+      <div class="upload-section">
+        <label for="file" class="upload-btn control-btn" id="selectBtn">📁 Select image</label>
+      </div>
+
+      <!-- Step 2: Preview + Predict (ẩn ban đầu) -->
+      <div id="previewSection" style="display: none;">
+        <div class="file-info">
+          <p id="fileName">Selected: image.jpg</p>
+        </div>
+        <div class="preview-container">
+          <img id="preview" class="image-preview" alt="Ảnh preview sẽ hiện ở đây" style="display: block; margin: 0 auto; max-width: 100%; max-height: 400px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); object-fit: contain;">
+        </div>
+        <div class="predict-section">
+          <button type="submit" class="predict-btn control-btn">🔍 Predict</button>
+        </div>
+      </div>
+    </form>
+
+    <!-- Step 3: Kết quả (ẩn ban đầu) -->
+    <div id="resultSection" {% if result or error %}style="display: block;"{% else %}style="display: none;"{% endif %}>
+      {% if result %}
+      <div class="result-content success">
+        <h3>✅ Result: {{ result }}</h3>
+      </div>
+      {% endif %}
+
+      {% if error %}
+      <div class="result-content error">
+        <h3>❌ Error: {{ error }}</h3>
+      </div>
+      {% endif %}
+    </div>
+  </div>
+
+  <script>
+    // Lấy các elements
+    const fileInput = document.getElementById('file');
+    const preview = document.getElementById('preview');
+    const previewSection = document.getElementById('previewSection');
+    const resultSection = document.getElementById('resultSection');
+    const fileNameDisplay = document.getElementById('fileName');
+
+    // Xử lý khi chọn ảnh
+    fileInput.addEventListener('change', function () {
+      const file = this.files[0];
+      if (file) {
+        // Hiển thị tên file
+        fileNameDisplay.textContent = `Selected: ${file.name}`;
+
+        const reader = new FileReader();
+        reader.onload = function (e) {
+          preview.src = e.target.result;
+          preview.style.display = 'block'; // Hiển thị ảnh preview
+          previewSection.style.display = 'block'; // Hiển thị section preview + nút Predict
+          resultSection.style.display = 'none'; // Ẩn kết quả cũ nếu có
+        };
+        reader.readAsDataURL(file);
+      } else {
+        previewSection.style.display = 'none'; // Ẩn preview nếu không có file
+        resultSection.style.display = 'none'; // Ẩn kết quả
+      }
+    });
+  </script>
+</body>
+</html>

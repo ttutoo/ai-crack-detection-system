@@ -263,33 +263,96 @@ input[type="file"] {
     transform: scale(1.05);
 }
 
-/* Result & error boxes */
-.result-box, .error-box {
-    margin-top: 50px;
-    padding: 30px;
-    border-radius: 12px;
-    background: rgba(255, 255, 255, 0.08);
-    box-shadow: 0 0 20px rgba(0,0,0,0.4);
-    animation: fadeIn 0.8s ease-in;
-}
-
-.result-box h2, .error-box h2 {
-    font-size: 28px;
-    margin-bottom: 10px;
-}
-
-.result-box p, .error-box p {
-    font-size: 22px;
-    color: #fff;
-}
-
-/* Footer consistent with home */
-footer {
-    background-color: #111;
-    color: #aaa;
+/* Upload section styling */
+.upload-section {
+    margin-bottom: 30px;
     text-align: center;
-    padding: 20px 0;
-    font-size: 14px;
-    letter-spacing: 0.5px;
+}
+.predict-section {
+    text-align: center;
+    margin-top: 30px;
+
+.predict-btn {
+    display: inline-block;
+    padding: 18px 50px;
+    background-color: #D2691E;
+    color: #D3D3D3;
+    text-decoration: none;
+    border-radius: 0px;
+    font-weight: 700;
+    font-size: 20px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border: 2px solid #D2691E;
+    cursor: pointer;
+    transition: all 0.3s ease;
 }
 
+.predict-btn:hover {
+    background-color: #F28C38;
+    color: #FFFFFF;
+    transform: scale(1.05);
+}
+
+/* Result boxes */
+.result-box {
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 600px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.result-box.success {
+    background-color: #d4edda;
+    border: 2px solid #c3e6cb;
+    color: #155724;
+}
+
+.result-box.error {
+    background-color: #f8d7da;
+    border: 2px solid #f5c6cb;
+    color: #721c24;
+}
+
+.result-box p {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 500;
+}
+}
+
+/* Image preview styling - căn giữa ảnh */
+.image-preview {
+    display: block !important;
+    max-width: 100% !important;
+    max-height: 400px !important;
+    width: auto !important;
+    height: auto !important;
+    margin: 0 auto !important;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    object-fit: contain;
+}
+
+.preview-container {
+    text-align: center !important;
+    margin: 20px 0 !important;
+    padding: 20px !important;
+    background-color: #f8f9fa;
+    border-radius: 12px;
+    border: 2px dashed #dee2e6;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    min-height: 200px;
+}
+
+/* Đảm bảo ảnh hiển thị căn giữa trên mọi thiết bị */
+@media (max-width: 768px) {
+    .image-preview {
+        max-width: 90% !important;
+        max-height: 300px !important;
+    }
+}

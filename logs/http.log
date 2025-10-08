@@ -1,3 +1,669 @@
 2025-10-05 11:05:28,461 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
 2025-10-05 11:12:01,656 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
 2025-10-05 11:12:08,943 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:10:43,056 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:10:43,136 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:10:43,138 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:10:53,133 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:10:53,214 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:10:53,216 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:10:57,244 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:10:57,290 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:10:57,292 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:11:02,857 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:11:02,915 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:11:02,917 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:12:20,484 - CrackDetectionApp - INFO - Processing uploaded file: not_cracked.jpg, size: 4862 bytes
+2025-10-08 03:12:20,484 - CrackDetectionApp - ERROR - Error reading file: 'UploadFile' object does not support the asynchronous context manager protocol
+2025-10-08 03:12:31,191 - CrackDetectionApp - INFO - Processing uploaded file: cracked.png, size: 979029 bytes
+2025-10-08 03:12:31,193 - CrackDetectionApp - ERROR - Error reading file: 'UploadFile' object does not support the asynchronous context manager protocol
+2025-10-08 03:12:40,287 - CrackDetectionApp - INFO - Processing uploaded file: not_cracked.jpg, size: 4862 bytes
+2025-10-08 03:12:40,288 - CrackDetectionApp - ERROR - Error reading file: 'UploadFile' object does not support the asynchronous context manager protocol
+2025-10-08 03:18:32,055 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:18:32,157 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:18:32,159 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:18:40,310 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:18:40,390 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:18:40,393 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:18:56,950 - CrackDetectionApp - INFO - Processing uploaded file: not_cracked.jpg, size: 4862 bytes
+2025-10-08 03:18:56,950 - CrackDetectionApp - INFO - Read 4862 bytes from file
+2025-10-08 03:18:56,979 - CrackDetectionApp - INFO - Opened image: mode=RGB, size=(170, 227)
+2025-10-08 03:18:57,125 - CrackDetectionApp - INFO - Full prediction output: [[0.99994624]]
+2025-10-08 03:18:57,125 - CrackDetectionApp - INFO - Raw prediction probability: 0.9999462366104126
+2025-10-08 03:18:57,125 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999462366104126
+2025-10-08 03:19:05,466 - CrackDetectionApp - INFO - Processing uploaded file: cracked.png, size: 979029 bytes
+2025-10-08 03:19:05,466 - CrackDetectionApp - INFO - Read 979029 bytes from file
+2025-10-08 03:19:05,467 - CrackDetectionApp - INFO - Opened image: mode=RGBA, size=(992, 680)
+2025-10-08 03:19:05,542 - CrackDetectionApp - INFO - Full prediction output: [[0.99997246]]
+2025-10-08 03:19:05,542 - CrackDetectionApp - INFO - Raw prediction probability: 0.9999724626541138
+2025-10-08 03:19:05,542 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999724626541138
+2025-10-08 03:21:33,536 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:21:33,612 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:21:33,614 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:21:33,614 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:21:33,623 - CrackDetectionApp - INFO - Processing uploaded file: cracked.png, size: 979029 bytes
+2025-10-08 03:21:33,623 - CrackDetectionApp - INFO - Read 979029 bytes from file
+2025-10-08 03:21:33,632 - CrackDetectionApp - INFO - Opened image: mode=RGBA, size=(992, 680)
+2025-10-08 03:21:33,664 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 240, 240, 3)
+2025-10-08 03:21:33,765 - CrackDetectionApp - INFO - Full prediction output: [[0.99997246]], shape: (1, 1)
+2025-10-08 03:21:33,765 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999724626541138
+2025-10-08 03:21:33,765 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999724626541138
+2025-10-08 03:21:40,808 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:21:40,853 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:21:40,854 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:21:40,855 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:21:40,857 - CrackDetectionApp - INFO - Processing uploaded file: not_cracked.jpg, size: 4862 bytes
+2025-10-08 03:21:40,857 - CrackDetectionApp - INFO - Read 4862 bytes from file
+2025-10-08 03:21:40,866 - CrackDetectionApp - INFO - Opened image: mode=RGB, size=(170, 227)
+2025-10-08 03:21:40,868 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 240, 240, 3)
+2025-10-08 03:21:40,921 - CrackDetectionApp - INFO - Full prediction output: [[0.99994624]], shape: (1, 1)
+2025-10-08 03:21:40,921 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999462366104126
+2025-10-08 03:21:40,921 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999462366104126
+2025-10-08 03:21:46,547 - CrackDetectionApp - INFO - Processing uploaded file: cracked.png, size: 979029 bytes
+2025-10-08 03:21:46,547 - CrackDetectionApp - INFO - Read 979029 bytes from file
+2025-10-08 03:21:46,548 - CrackDetectionApp - INFO - Opened image: mode=RGBA, size=(992, 680)
+2025-10-08 03:21:46,602 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 240, 240, 3)
+2025-10-08 03:21:46,633 - CrackDetectionApp - INFO - Full prediction output: [[0.99997246]], shape: (1, 1)
+2025-10-08 03:21:46,633 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999724626541138
+2025-10-08 03:21:46,633 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999724626541138
+2025-10-08 03:24:08,802 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:24:08,894 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:24:08,896 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:24:08,896 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:24:15,376 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:24:15,429 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:24:15,431 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:24:15,431 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:24:21,601 - CrackDetectionApp - INFO - Processing uploaded file: not_cracked.jpg, size: 4862 bytes
+2025-10-08 03:24:21,602 - CrackDetectionApp - INFO - Read 4862 bytes from file
+2025-10-08 03:24:21,631 - CrackDetectionApp - INFO - Opened image: mode=RGB, size=(170, 227)
+2025-10-08 03:24:21,635 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 227, 227, 3)
+2025-10-08 03:24:21,739 - CrackDetectionApp - ERROR - Prediction error: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 5408)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 227, 227, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:24:21,739 - CrackDetectionApp - ERROR - Error during prediction: Failed to predict image: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 5408)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 227, 227, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:24:29,262 - CrackDetectionApp - INFO - Processing uploaded file: cracked.png, size: 979029 bytes
+2025-10-08 03:24:29,263 - CrackDetectionApp - INFO - Read 979029 bytes from file
+2025-10-08 03:24:29,264 - CrackDetectionApp - INFO - Opened image: mode=RGBA, size=(992, 680)
+2025-10-08 03:24:29,318 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 227, 227, 3)
+2025-10-08 03:24:29,350 - CrackDetectionApp - ERROR - Prediction error: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 5408)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 227, 227, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:24:29,350 - CrackDetectionApp - ERROR - Error during prediction: Failed to predict image: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 5408)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 227, 227, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:26:18,899 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:26:18,998 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:26:19,000 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:26:19,000 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:26:19,000 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:26:26,171 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:26:26,234 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:26:26,237 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:26:26,237 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:26:26,237 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:26:32,369 - CrackDetectionApp - INFO - Processing uploaded file: cracked.png, size: 979029 bytes
+2025-10-08 03:26:32,370 - CrackDetectionApp - INFO - Read 979029 bytes from file
+2025-10-08 03:26:32,388 - CrackDetectionApp - INFO - Opened image: mode=RGBA, size=(992, 680)
+2025-10-08 03:26:32,433 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 224, 224, 3)
+2025-10-08 03:26:32,530 - CrackDetectionApp - ERROR - Prediction error: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 5408)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 224, 224, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:26:32,530 - CrackDetectionApp - ERROR - Error during prediction: Failed to predict image: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 5408)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 224, 224, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:26:42,467 - CrackDetectionApp - INFO - Processing uploaded file: cracked.png, size: 979029 bytes
+2025-10-08 03:26:42,468 - CrackDetectionApp - INFO - Read 979029 bytes from file
+2025-10-08 03:26:42,469 - CrackDetectionApp - INFO - Opened image: mode=RGBA, size=(992, 680)
+2025-10-08 03:26:42,519 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 224, 224, 3)
+2025-10-08 03:26:42,574 - CrackDetectionApp - ERROR - Prediction error: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 5408)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 224, 224, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:26:42,574 - CrackDetectionApp - ERROR - Error during prediction: Failed to predict image: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 5408)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 224, 224, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:28:03,278 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:28:03,360 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:28:03,362 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:28:03,362 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:28:03,362 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:28:03,370 - CrackDetectionApp - INFO - Processing uploaded file: cracked.png, size: 979029 bytes
+2025-10-08 03:28:03,370 - CrackDetectionApp - INFO - Read 979029 bytes from file
+2025-10-08 03:28:03,380 - CrackDetectionApp - INFO - Opened image: mode=RGBA, size=(992, 680)
+2025-10-08 03:28:03,412 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 227, 227, 3)
+2025-10-08 03:28:03,486 - CrackDetectionApp - ERROR - Prediction error: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 5408)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 227, 227, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:28:03,486 - CrackDetectionApp - ERROR - Error during prediction: Failed to predict image: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 5408)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 227, 227, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:28:09,986 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:28:10,033 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:28:10,035 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:28:10,035 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:28:10,035 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:28:10,043 - CrackDetectionApp - INFO - Processing uploaded file: cracked.png, size: 979029 bytes
+2025-10-08 03:28:10,043 - CrackDetectionApp - INFO - Read 979029 bytes from file
+2025-10-08 03:28:10,051 - CrackDetectionApp - INFO - Opened image: mode=RGBA, size=(992, 680)
+2025-10-08 03:28:10,082 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 227, 227, 3)
+2025-10-08 03:28:10,114 - CrackDetectionApp - ERROR - Prediction error: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 5408)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 227, 227, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:28:10,114 - CrackDetectionApp - ERROR - Error during prediction: Failed to predict image: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 5408)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 227, 227, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:28:47,121 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:28:47,169 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:28:47,171 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:28:47,171 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:28:47,171 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:28:50,603 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:28:50,649 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:28:50,651 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:28:50,651 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:28:50,651 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:28:53,952 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:28:54,009 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:28:54,011 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:28:54,011 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:28:54,011 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:28:57,817 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:28:57,932 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:28:57,942 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:28:57,942 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:28:57,942 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:29:01,552 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:29:01,601 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:29:01,603 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:29:01,603 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:29:01,603 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:29:04,978 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:29:05,026 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:29:05,028 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:29:05,028 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:29:05,028 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:29:08,962 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:29:09,070 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:29:09,074 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:29:09,074 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:29:09,074 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:29:42,952 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:29:43,012 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:29:43,014 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:29:43,014 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:29:43,014 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:30:07,739 - CrackDetectionApp - INFO - Processing uploaded file: cracked.png, size: 979029 bytes
+2025-10-08 03:30:07,740 - CrackDetectionApp - INFO - Read 979029 bytes from file
+2025-10-08 03:30:07,762 - CrackDetectionApp - INFO - Opened image: mode=RGBA, size=(992, 680)
+2025-10-08 03:30:07,801 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 227, 227, 3)
+2025-10-08 03:30:07,856 - CrackDetectionApp - ERROR - Prediction error: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 5408)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 227, 227, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:30:07,856 - CrackDetectionApp - ERROR - Error during prediction: Failed to predict image: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 5408)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 227, 227, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:30:12,795 - CrackDetectionApp - INFO - Processing uploaded file: cracked.png, size: 979029 bytes
+2025-10-08 03:30:12,796 - CrackDetectionApp - INFO - Read 979029 bytes from file
+2025-10-08 03:30:12,797 - CrackDetectionApp - INFO - Opened image: mode=RGBA, size=(992, 680)
+2025-10-08 03:30:12,848 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 227, 227, 3)
+2025-10-08 03:30:12,896 - CrackDetectionApp - ERROR - Prediction error: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 5408)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 227, 227, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:30:12,896 - CrackDetectionApp - ERROR - Error during prediction: Failed to predict image: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 5408)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 227, 227, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:31:42,084 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:31:42,164 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:31:42,166 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:31:42,166 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:31:42,166 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:31:47,461 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:31:47,521 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:31:47,523 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:31:47,523 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:31:47,523 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:31:51,553 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:31:51,599 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:31:51,600 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:31:51,600 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:31:51,600 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:31:55,085 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:31:55,130 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:31:55,132 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:31:55,132 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:31:55,132 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:31:58,608 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:31:58,671 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:31:58,672 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:31:58,673 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:31:58,673 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:32:02,277 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:32:02,333 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:32:02,335 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:32:02,336 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:32:02,336 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:32:15,628 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:32:15,675 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:32:15,677 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:32:15,677 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:32:15,677 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:32:30,570 - CrackDetectionApp - INFO - Processing uploaded file: cracked.png, size: 979029 bytes
+2025-10-08 03:32:30,571 - CrackDetectionApp - INFO - Read 979029 bytes from file
+2025-10-08 03:32:30,585 - CrackDetectionApp - INFO - Opened image: mode=RGBA, size=(992, 680)
+2025-10-08 03:32:30,621 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 227, 227, 3)
+2025-10-08 03:32:30,729 - CrackDetectionApp - ERROR - Prediction error: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 5408)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 227, 227, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:32:30,729 - CrackDetectionApp - ERROR - Error during prediction: Failed to predict image: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 5408)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 227, 227, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:32:49,867 - CrackDetectionApp - INFO - Processing uploaded file: cracked.png, size: 979029 bytes
+2025-10-08 03:32:49,868 - CrackDetectionApp - INFO - Read 979029 bytes from file
+2025-10-08 03:32:49,870 - CrackDetectionApp - INFO - Opened image: mode=RGBA, size=(992, 680)
+2025-10-08 03:32:49,924 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 227, 227, 3)
+2025-10-08 03:32:50,046 - CrackDetectionApp - ERROR - Prediction error: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 5408)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 227, 227, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:32:50,046 - CrackDetectionApp - ERROR - Error during prediction: Failed to predict image: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 5408)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 227, 227, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:32:57,875 - CrackDetectionApp - INFO - Processing uploaded file: not_cracked.jpg, size: 4862 bytes
+2025-10-08 03:32:57,876 - CrackDetectionApp - INFO - Read 4862 bytes from file
+2025-10-08 03:32:57,877 - CrackDetectionApp - INFO - Opened image: mode=RGB, size=(170, 227)
+2025-10-08 03:32:57,882 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 227, 227, 3)
+2025-10-08 03:32:57,941 - CrackDetectionApp - ERROR - Prediction error: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 5408)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 227, 227, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:32:57,941 - CrackDetectionApp - ERROR - Error during prediction: Failed to predict image: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 5408)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 227, 227, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:34:17,617 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:34:17,732 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:34:17,739 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:34:17,739 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:34:17,739 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:34:23,759 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:34:23,808 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:34:23,810 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:34:23,810 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:34:23,810 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:34:31,850 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:34:31,903 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:34:31,905 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:34:31,905 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:34:31,905 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:34:49,609 - CrackDetectionApp - INFO - Processing uploaded file: cracked.png, size: 979029 bytes
+2025-10-08 03:34:49,611 - CrackDetectionApp - INFO - Read 979029 bytes from file
+2025-10-08 03:34:49,639 - CrackDetectionApp - INFO - Opened image: mode=RGBA, size=(992, 680)
+2025-10-08 03:34:49,679 - CrackDetectionApp - INFO - Trying size (46, 46): 6348 features
+2025-10-08 03:34:49,682 - CrackDetectionApp - INFO - Trying size (45, 45): 6075 features
+2025-10-08 03:34:49,685 - CrackDetectionApp - INFO - Trying size (48, 48): 6912 features
+2025-10-08 03:34:49,688 - CrackDetectionApp - INFO - Trying size (42, 42): 5292 features
+2025-10-08 03:34:49,688 - CrackDetectionApp - INFO - Final preprocessed image shape: (1, 42, 42, 3)
+2025-10-08 03:34:49,688 - CrackDetectionApp - INFO - Flattened features: 5,292
+2025-10-08 03:34:49,815 - CrackDetectionApp - ERROR - Prediction error: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 128)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 42, 42, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:34:49,815 - CrackDetectionApp - ERROR - Error during prediction: Failed to predict image: Exception encountered when calling Sequential.call().
+
+[1mInput 0 of layer "dense" is incompatible with the layer: expected axis -1 of input shape to have value 6272, but received input with shape (1, 128)[0m
+
+Arguments received by Sequential.call():
+  • inputs=tf.Tensor(shape=(1, 42, 42, 3), dtype=float32)
+  • training=False
+  • mask=None
+  • kwargs=<class 'inspect._empty'>
+2025-10-08 03:36:05,636 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:36:05,690 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:36:05,692 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:36:05,692 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:36:05,692 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:36:10,352 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:36:10,399 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:36:10,401 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:36:10,401 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:36:10,401 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:36:19,016 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:36:19,062 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:36:19,064 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:36:19,064 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:36:19,064 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:37:29,288 - CrackDetectionApp - INFO - Processing uploaded file: cracked.png, size: 979029 bytes
+2025-10-08 03:37:29,289 - CrackDetectionApp - INFO - Read 979029 bytes from file
+2025-10-08 03:37:29,320 - CrackDetectionApp - INFO - Opened image: mode=RGBA, size=(992, 680)
+2025-10-08 03:37:29,362 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 240, 240, 3)
+2025-10-08 03:37:29,363 - CrackDetectionApp - INFO - Flattened features: 172,800
+2025-10-08 03:37:29,478 - CrackDetectionApp - INFO - Full prediction output: [[0.99997246]], shape: (1, 1)
+2025-10-08 03:37:29,478 - CrackDetectionApp - INFO - Raw prediction probability (for Cracked): 0.9999724626541138
+2025-10-08 03:37:29,478 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999724626541138 (threshold: 0.3)
+2025-10-08 03:37:29,478 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999724626541138
+2025-10-08 03:37:35,644 - CrackDetectionApp - INFO - Processing uploaded file: not_cracked.jpg, size: 4862 bytes
+2025-10-08 03:37:35,645 - CrackDetectionApp - INFO - Read 4862 bytes from file
+2025-10-08 03:37:35,647 - CrackDetectionApp - INFO - Opened image: mode=RGB, size=(170, 227)
+2025-10-08 03:37:35,653 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 240, 240, 3)
+2025-10-08 03:37:35,654 - CrackDetectionApp - INFO - Flattened features: 172,800
+2025-10-08 03:37:35,734 - CrackDetectionApp - INFO - Full prediction output: [[0.99994624]], shape: (1, 1)
+2025-10-08 03:37:35,734 - CrackDetectionApp - INFO - Raw prediction probability (for Cracked): 0.9999462366104126
+2025-10-08 03:37:35,734 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999462366104126 (threshold: 0.3)
+2025-10-08 03:37:35,734 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999462366104126
+2025-10-08 03:37:54,447 - CrackDetectionApp - INFO - Processing uploaded file: cracked.png, size: 979029 bytes
+2025-10-08 03:37:54,448 - CrackDetectionApp - INFO - Read 979029 bytes from file
+2025-10-08 03:37:54,450 - CrackDetectionApp - INFO - Opened image: mode=RGBA, size=(992, 680)
+2025-10-08 03:37:54,500 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 240, 240, 3)
+2025-10-08 03:37:54,501 - CrackDetectionApp - INFO - Flattened features: 172,800
+2025-10-08 03:37:54,542 - CrackDetectionApp - INFO - Full prediction output: [[0.99997246]], shape: (1, 1)
+2025-10-08 03:37:54,542 - CrackDetectionApp - INFO - Raw prediction probability (for Cracked): 0.9999724626541138
+2025-10-08 03:37:54,542 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999724626541138 (threshold: 0.3)
+2025-10-08 03:37:54,542 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999724626541138
+2025-10-08 03:38:22,163 - CrackDetectionApp - INFO - Processing uploaded file: not_cracked.jpg, size: 4862 bytes
+2025-10-08 03:38:22,165 - CrackDetectionApp - INFO - Read 4862 bytes from file
+2025-10-08 03:38:22,166 - CrackDetectionApp - INFO - Opened image: mode=RGB, size=(170, 227)
+2025-10-08 03:38:22,171 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 240, 240, 3)
+2025-10-08 03:38:22,172 - CrackDetectionApp - INFO - Flattened features: 172,800
+2025-10-08 03:38:22,239 - CrackDetectionApp - INFO - Full prediction output: [[0.99994624]], shape: (1, 1)
+2025-10-08 03:38:22,239 - CrackDetectionApp - INFO - Raw prediction probability (for Cracked): 0.9999462366104126
+2025-10-08 03:38:22,239 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999462366104126 (threshold: 0.3)
+2025-10-08 03:38:22,239 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999462366104126
+2025-10-08 03:38:42,391 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:38:42,455 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:38:42,457 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:38:42,457 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:38:42,457 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:38:53,810 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:38:53,879 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:38:53,881 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:38:53,881 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:38:53,881 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:39:11,803 - CrackDetectionApp - INFO - Processing uploaded file: cracked.png, size: 979029 bytes
+2025-10-08 03:39:11,804 - CrackDetectionApp - INFO - Read 979029 bytes from file
+2025-10-08 03:39:11,832 - CrackDetectionApp - INFO - Opened image: mode=RGBA, size=(992, 680)
+2025-10-08 03:39:11,871 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 240, 240, 3)
+2025-10-08 03:39:11,871 - CrackDetectionApp - INFO - Flattened features: 172,800
+2025-10-08 03:39:12,014 - CrackDetectionApp - INFO - Full prediction output: [[0.99997246]], shape: (1, 1)
+2025-10-08 03:39:12,014 - CrackDetectionApp - INFO - Raw prediction probability (for Cracked): 0.9999724626541138
+2025-10-08 03:39:12,014 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999724626541138 (threshold: 0.8)
+2025-10-08 03:39:12,014 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999724626541138
+2025-10-08 03:39:18,029 - CrackDetectionApp - INFO - Processing uploaded file: not_cracked.jpg, size: 4862 bytes
+2025-10-08 03:39:18,029 - CrackDetectionApp - INFO - Read 4862 bytes from file
+2025-10-08 03:39:18,030 - CrackDetectionApp - INFO - Opened image: mode=RGB, size=(170, 227)
+2025-10-08 03:39:18,036 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 240, 240, 3)
+2025-10-08 03:39:18,036 - CrackDetectionApp - INFO - Flattened features: 172,800
+2025-10-08 03:39:18,090 - CrackDetectionApp - INFO - Full prediction output: [[0.99994624]], shape: (1, 1)
+2025-10-08 03:39:18,090 - CrackDetectionApp - INFO - Raw prediction probability (for Cracked): 0.9999462366104126
+2025-10-08 03:39:18,090 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999462366104126 (threshold: 0.8)
+2025-10-08 03:39:18,090 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999462366104126
+2025-10-08 03:40:22,674 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:40:22,747 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:40:22,749 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:40:22,750 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:40:22,750 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:40:26,895 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:40:26,940 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:40:26,943 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:40:26,943 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:40:26,943 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:40:35,609 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:40:35,679 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:40:35,681 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:40:35,681 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:40:35,681 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:40:55,497 - CrackDetectionApp - INFO - Processing uploaded file: cracked.png, size: 979029 bytes
+2025-10-08 03:40:55,498 - CrackDetectionApp - INFO - Read 979029 bytes from file
+2025-10-08 03:40:55,521 - CrackDetectionApp - INFO - Opened image: mode=RGBA, size=(992, 680)
+2025-10-08 03:40:55,560 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 240, 240, 3)
+2025-10-08 03:40:55,561 - CrackDetectionApp - INFO - Flattened features: 172,800
+2025-10-08 03:40:55,770 - CrackDetectionApp - INFO - Full prediction output: [[0.99997246]], shape: (1, 1)
+2025-10-08 03:40:55,770 - CrackDetectionApp - INFO - Raw prediction probability (for Cracked): 0.9999724626541138
+2025-10-08 03:40:55,770 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999724626541138 (threshold: 0.95)
+2025-10-08 03:40:55,770 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999724626541138
+2025-10-08 03:41:02,132 - CrackDetectionApp - INFO - Processing uploaded file: not_cracked.jpg, size: 4862 bytes
+2025-10-08 03:41:02,132 - CrackDetectionApp - INFO - Read 4862 bytes from file
+2025-10-08 03:41:02,133 - CrackDetectionApp - INFO - Opened image: mode=RGB, size=(170, 227)
+2025-10-08 03:41:02,139 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 240, 240, 3)
+2025-10-08 03:41:02,139 - CrackDetectionApp - INFO - Flattened features: 172,800
+2025-10-08 03:41:02,194 - CrackDetectionApp - INFO - Full prediction output: [[0.99994624]], shape: (1, 1)
+2025-10-08 03:41:02,195 - CrackDetectionApp - INFO - Raw prediction probability (for Cracked): 0.9999462366104126
+2025-10-08 03:41:02,195 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999462366104126 (threshold: 0.95)
+2025-10-08 03:41:02,195 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999462366104126
+2025-10-08 03:43:26,031 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:43:26,089 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:43:26,091 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:43:26,091 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:43:26,091 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:43:34,873 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:43:34,931 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:43:34,933 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:43:34,933 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:43:34,933 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:43:47,833 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:43:47,897 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:43:47,899 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:43:47,899 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:43:47,899 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:44:08,064 - CrackDetectionApp - INFO - Processing uploaded file: cracked.png, size: 979029 bytes
+2025-10-08 03:44:08,064 - CrackDetectionApp - INFO - Read 979029 bytes from file
+2025-10-08 03:44:08,088 - CrackDetectionApp - INFO - Opened image: mode=RGBA, size=(992, 680)
+2025-10-08 03:44:08,129 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 240, 240, 3)
+2025-10-08 03:44:08,129 - CrackDetectionApp - INFO - Flattened features: 172,800
+2025-10-08 03:44:08,298 - CrackDetectionApp - INFO - Full prediction output: [[0.99997246]], shape: (1, 1)
+2025-10-08 03:44:08,298 - CrackDetectionApp - INFO - Raw prediction probability (for Cracked): 0.9999724626541138
+2025-10-08 03:44:08,298 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999724626541138 (threshold: 0.99)
+2025-10-08 03:44:08,298 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999724626541138
+2025-10-08 03:44:13,486 - CrackDetectionApp - INFO - Processing uploaded file: not_cracked.jpg, size: 4862 bytes
+2025-10-08 03:44:13,486 - CrackDetectionApp - INFO - Read 4862 bytes from file
+2025-10-08 03:44:13,487 - CrackDetectionApp - INFO - Opened image: mode=RGB, size=(170, 227)
+2025-10-08 03:44:13,493 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 240, 240, 3)
+2025-10-08 03:44:13,493 - CrackDetectionApp - INFO - Flattened features: 172,800
+2025-10-08 03:44:13,557 - CrackDetectionApp - INFO - Full prediction output: [[0.99994624]], shape: (1, 1)
+2025-10-08 03:44:13,557 - CrackDetectionApp - INFO - Raw prediction probability (for Cracked): 0.9999462366104126
+2025-10-08 03:44:13,557 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999462366104126 (threshold: 0.99)
+2025-10-08 03:44:13,557 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999462366104126
+2025-10-08 03:44:35,981 - CrackDetectionApp - INFO - Processing uploaded file: cracked.png, size: 979029 bytes
+2025-10-08 03:44:35,984 - CrackDetectionApp - INFO - Read 979029 bytes from file
+2025-10-08 03:44:35,985 - CrackDetectionApp - INFO - Opened image: mode=RGBA, size=(992, 680)
+2025-10-08 03:44:36,034 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 240, 240, 3)
+2025-10-08 03:44:36,034 - CrackDetectionApp - INFO - Flattened features: 172,800
+2025-10-08 03:44:36,080 - CrackDetectionApp - INFO - Full prediction output: [[0.99997246]], shape: (1, 1)
+2025-10-08 03:44:36,080 - CrackDetectionApp - INFO - Raw prediction probability (for Cracked): 0.9999724626541138
+2025-10-08 03:44:36,080 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999724626541138 (threshold: 0.99)
+2025-10-08 03:44:36,080 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999724626541138
+2025-10-08 03:44:44,239 - CrackDetectionApp - INFO - Processing uploaded file: not_cracked.jpg, size: 4862 bytes
+2025-10-08 03:44:44,240 - CrackDetectionApp - INFO - Read 4862 bytes from file
+2025-10-08 03:44:44,240 - CrackDetectionApp - INFO - Opened image: mode=RGB, size=(170, 227)
+2025-10-08 03:44:44,242 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 240, 240, 3)
+2025-10-08 03:44:44,242 - CrackDetectionApp - INFO - Flattened features: 172,800
+2025-10-08 03:44:44,288 - CrackDetectionApp - INFO - Full prediction output: [[0.99994624]], shape: (1, 1)
+2025-10-08 03:44:44,288 - CrackDetectionApp - INFO - Raw prediction probability (for Cracked): 0.9999462366104126
+2025-10-08 03:44:44,288 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999462366104126 (threshold: 0.99)
+2025-10-08 03:44:44,288 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999462366104126
+2025-10-08 03:45:08,655 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:45:08,715 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:45:08,717 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:45:08,717 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:45:08,718 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:45:15,781 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:45:15,828 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:45:15,830 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:45:15,830 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:45:15,830 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:45:29,505 - CrackDetectionApp - INFO - Processing uploaded file: not_cracked.jpg, size: 4862 bytes
+2025-10-08 03:45:29,506 - CrackDetectionApp - INFO - Read 4862 bytes from file
+2025-10-08 03:45:29,537 - CrackDetectionApp - INFO - Opened image: mode=RGB, size=(170, 227)
+2025-10-08 03:45:29,540 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 240, 240, 3)
+2025-10-08 03:45:29,540 - CrackDetectionApp - INFO - Flattened features: 172,800
+2025-10-08 03:45:29,626 - CrackDetectionApp - INFO - Full prediction output: [[0.99994624]], shape: (1, 1)
+2025-10-08 03:45:29,626 - CrackDetectionApp - INFO - Raw prediction probability (for Cracked): 0.9999462366104126
+2025-10-08 03:45:29,626 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999462366104126 (threshold: 0.5)
+2025-10-08 03:45:29,626 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999462366104126
+2025-10-08 03:45:35,194 - CrackDetectionApp - INFO - Processing uploaded file: cracked.png, size: 979029 bytes
+2025-10-08 03:45:35,194 - CrackDetectionApp - INFO - Read 979029 bytes from file
+2025-10-08 03:45:35,195 - CrackDetectionApp - INFO - Opened image: mode=RGBA, size=(992, 680)
+2025-10-08 03:45:35,225 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 240, 240, 3)
+2025-10-08 03:45:35,225 - CrackDetectionApp - INFO - Flattened features: 172,800
+2025-10-08 03:45:35,254 - CrackDetectionApp - INFO - Full prediction output: [[0.99997246]], shape: (1, 1)
+2025-10-08 03:45:35,254 - CrackDetectionApp - INFO - Raw prediction probability (for Cracked): 0.9999724626541138
+2025-10-08 03:45:35,254 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999724626541138 (threshold: 0.5)
+2025-10-08 03:45:35,254 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999724626541138
+2025-10-08 03:46:13,272 - CrackDetectionApp - INFO - Loading model from models/weights/crack_detection_model.h5
+2025-10-08 03:46:13,352 - absl - WARNING - Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+2025-10-08 03:46:13,353 - CrackDetectionApp - INFO - Model loaded successfully
+2025-10-08 03:46:13,353 - CrackDetectionApp - INFO - Model input shape: (None, 240, 240, 3)
+2025-10-08 03:46:13,353 - CrackDetectionApp - INFO - Model output shape: (None, 1)
+2025-10-08 03:46:36,346 - CrackDetectionApp - INFO - Processing uploaded file: cracked.png, size: 979029 bytes
+2025-10-08 03:46:36,347 - CrackDetectionApp - INFO - Read 979029 bytes from file
+2025-10-08 03:46:36,366 - CrackDetectionApp - INFO - Opened image: mode=RGBA, size=(992, 680)
+2025-10-08 03:46:36,401 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 240, 240, 3)
+2025-10-08 03:46:36,401 - CrackDetectionApp - INFO - Flattened features: 172,800
+2025-10-08 03:46:36,534 - CrackDetectionApp - INFO - Full prediction output: [[0.99997246]], shape: (1, 1)
+2025-10-08 03:46:36,535 - CrackDetectionApp - INFO - Raw prediction probability (for Cracked): 0.9999724626541138
+2025-10-08 03:46:36,535 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999724626541138 (threshold: 0.5)
+2025-10-08 03:46:36,535 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999724626541138
+2025-10-08 03:46:41,825 - CrackDetectionApp - INFO - Processing uploaded file: not_cracked.jpg, size: 4862 bytes
+2025-10-08 03:46:41,825 - CrackDetectionApp - INFO - Read 4862 bytes from file
+2025-10-08 03:46:41,826 - CrackDetectionApp - INFO - Opened image: mode=RGB, size=(170, 227)
+2025-10-08 03:46:41,832 - CrackDetectionApp - INFO - Preprocessed image shape: (1, 240, 240, 3)
+2025-10-08 03:46:41,832 - CrackDetectionApp - INFO - Flattened features: 172,800
+2025-10-08 03:46:41,888 - CrackDetectionApp - INFO - Full prediction output: [[0.99994624]], shape: (1, 1)
+2025-10-08 03:46:41,891 - CrackDetectionApp - INFO - Raw prediction probability (for Cracked): 0.9999462366104126
+2025-10-08 03:46:41,891 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999462366104126 (threshold: 0.5)
+2025-10-08 03:46:41,891 - CrackDetectionApp - INFO - Prediction result: Cracked with confidence 0.9999462366104126
