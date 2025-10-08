@@ -2,7 +2,7 @@
 # 🧱 Crack Detection Web Application
 
 ## 🩺 Overview  
-A lightweight **web application for detecting road surface cracks** using a pre-trained CNN model.  
+A lightweight **web application for detecting road surface cracks** using a CNN model.  
 Built with **FastAPI** (backend) and **HTML/CSS/JavaScript** (frontend), the app allows users to upload road images and instantly receive predictions:  
 >  **"Not Cracked"** or  **"Cracked"**.
 
