@@ -3,7 +3,7 @@
 
 ## 🩺 Overview  
 A lightweight **web application for detecting road surface cracks** using a CNN model.  
-Built with **FastAPI** (backend) and **HTML/CSS/JavaScript** (frontend), the app allows users to upload road images and instantly receive predictions:  
+Built with **FastAPI** (backend) and **HTML/CSS/JavaScript** (frontend), the app allows users to upload an image and instantly receive predictions:  
 >  **"Not Cracked"** or  **"Cracked"**.
 
 The model achieves approximately **92.77% accuracy** on the test dataset.  
