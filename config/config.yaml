@@ -1,0 +1,30 @@
+# Application configuration
+app:
+  name: "Road Crack Detection System"
+  version: "1.0.0"
+  debug: true
+  host: "0.0.0.0"
+  port: 8000
+
+# Model configuration
+model:
+  path: "models/crack_detection_model.h5"
+  input_shape: [224, 224, 3]
+  confidence_threshold: 0.5
+
+# Upload configuration
+upload:
+  max_file_size: 10485760  # 10MB in bytes
+  allowed_extensions: [".jpg", ".jpeg", ".png"]
+  upload_folder: "uploads"
+
+# Logging configuration
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/app.log"
+
+# Database configuration (if needed)
+database:
+  url: "sqlite:///crack_detection.db"
+  echo: false

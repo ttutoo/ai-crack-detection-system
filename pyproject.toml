@@ -1,0 +1,112 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "road-crack-detection"
+version = "1.0.0"
+description = "Road crack detection system using CNN and FastAPI"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    {name = "Your Name", email = "your.email@example.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+dependencies = [
+    "fastapi>=0.104.0",
+    "uvicorn[standard]>=0.24.0",
+    "tensorflow>=2.13.0",
+    "numpy>=1.24.0",
+    "pillow>=10.0.0",
+    "jinja2>=3.1.0",
+    "python-multipart>=0.0.6",
+    "pyyaml>=6.0",
+    "h5py>=3.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-asyncio>=0.21.0",
+    "black>=23.0.0",
+    "isort>=5.12.0",
+    "flake8>=6.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/road-crack-detection"
+Repository = "https://github.com/yourusername/road-crack-detection.git"
+Issues = "https://github.com/yourusername/road-crack-detection/issues"
+
+[tool.hatch.envs.default]
+dependencies = [
+    "fastapi>=0.104.0",
+    "uvicorn[standard]>=0.24.0",
+    "tensorflow>=2.13.0",
+    "numpy>=1.24.0",
+    "pillow>=10.0.0",
+    "jinja2>=3.1.0",
+    "python-multipart>=0.0.6",
+    "pyyaml>=6.0",
+    "h5py>=3.9.0",
+]
+
+[tool.hatch.envs.dev]
+dependencies = [
+    "fastapi>=0.104.0",
+    "uvicorn[standard]>=0.24.0",
+    "tensorflow>=2.13.0",
+    "numpy>=1.24.0",
+    "pillow>=10.0.0",
+    "jinja2>=3.1.0",
+    "python-multipart>=0.0.6",
+    "pyyaml>=6.0",
+    "h5py>=3.9.0",
+    "pytest>=7.0.0",
+    "pytest-asyncio>=0.21.0",
+    "black>=23.0.0",
+    "isort>=5.12.0",
+    "flake8>=6.0.0",
+]
+
+[tool.black]
+line-length = 88
+target-version = ['py38']
+include = '\.pyi?$'
+extend-exclude = '''
+/(
+  # directories
+  \.eggs
+  | \.git
+  | \.hg
+  | \.mypy_cache
+  | \.tox
+  | \.venv
+  | build
+  | dist
+)/
+'''
+
+[tool.isort]
+profile = "black"
+line_length = 88
+
+[tool.flake8]
+max-line-length = 88
+extend-ignore = ["E203", "W503"]
+exclude = [
+    ".git",
+    "__pycache__",
+    "build",
+    "dist",
+    "*.egg-info",
+]
