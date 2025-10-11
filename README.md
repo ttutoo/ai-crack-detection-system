@@ -1,7 +1,7 @@
 
-# 🧱 AI-Powered crack detection system
+# AI-Powered crack detection system
 
-## 🩺 Overview  
+## Overview  
 A lightweight **web application for detecting road surface cracks** using a CNN model.  
 Built with **FastAPI** (backend) and **HTML/CSS/JavaScript** (frontend), the app allows users to upload a photo of the road surface and instantly receive predictions:  
 >  **"Not Cracked"** or  **"Cracked"**.
@@ -10,15 +10,15 @@ The model achieves approximately **94% accuracy** on the test dataset.
 Additional features include **logging**, **CORS support**, and **error handling** for a smooth user experience.
 
 
-## 🚀 Features
+## Features
 
-- 🖼️ Upload road surface images for instant crack detection  
-- ⚙️ FastAPI backend with `/predict` endpoint for model inference  
-- 💻 Clean and simple frontend with image preview & prediction display  
-- 📜 Request and prediction logging in `logs/http.log`  
+- Upload road surface images for instant crack detection  
+- FastAPI backend with `/predict` endpoint for model inference  
+- Clean and simple frontend with image preview & prediction display  
+- Request and prediction logging in `logs/http.log`  
 
 
-## 🧩 Technologies
+## Technologies
 
 | Layer | Tools / Libraries |
 |:------|:------------------|
@@ -27,14 +27,14 @@ Additional features include **logging**, **CORS support**, and **error handling*
 | **Frontend** | HTML, CSS, JavaScript, Jinja2 |
 
 
-## 🛠️ Installation
+## Installation
 
 ### **Prerequisites**
 - Python **3.11+**  
 - `pip` package manager  
 
 
-## 💡 Usage
+## Usage
 
 1. Open the app in your browser:
 
@@ -58,10 +58,10 @@ Additional features include **logging**, **CORS support**, and **error handling*
    logs/http.log
    ```
 
-## 📁 Project Structure
+## Project Structure
 
 ```
-📦 ai-crack-detection-system/
+ai-crack-detection-system/
 ├── 📁 config/
 │   ├── __init__.py
 │   ├── app_cfg.py
