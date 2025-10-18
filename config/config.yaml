@@ -5,26 +5,95 @@ app:
   debug: true
   host: "0.0.0.0"
   port: 8000
+  # CORS settings
+  cors:
+    allow_origins: ["*"]
+    allow_methods: ["*"]
+    allow_headers: ["*"]
+    allow_credentials: true
 
 # Model configuration
 model:
   path: "models/crack_detection_model.h5"
   input_shape: [224, 224, 3]
   confidence_threshold: 0.5
+  # Model loading settings
+  load_on_startup: true
+  cache_predictions: true
+  prediction_cache_ttl: 3600  # seconds
 
 # Upload configuration
 upload:
   max_file_size: 10485760  # 10MB in bytes
-  allowed_extensions: [".jpg", ".jpeg", ".png"]
+  allowed_extensions: [".jpg", ".jpeg", ".png", ".bmp", ".tiff"]
   upload_folder: "uploads"
+  temp_folder: "temp_uploads"
+  cleanup_temp_files: true
+  temp_file_retention_hours: 24
 
 # Logging configuration
 logging:
   level: "INFO"
   format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
   file: "logs/app.log"
+  max_file_size: 10485760  # 10MB
+  backup_count: 5
+  # Enable/disable specific loggers
+  loggers:
+    app: true
+    model: true
+    prediction: true
+    upload: true
+    middleware: true
 
-# Database configuration (if needed)
+# Caching configuration
+cache:
+  enabled: true
+  type: "memory"  # memory, redis, filesystem
+  # Memory cache settings
+  memory:
+    max_size: 1000
+    ttl: 3600  # default TTL in seconds
+  # Redis cache settings (if using Redis)
+  redis:
+    host: "localhost"
+    port: 6379
+    db: 0
+    password: ""
+    ttl: 3600
+  # Filesystem cache settings
+  filesystem:
+    cache_dir: ".cache"
+    ttl: 3600
+    max_size: 1000
+
+# Database configuration
 database:
   url: "sqlite:///crack_detection.db"
   echo: false
+  pool_pre_ping: true
+
+# Security configuration
+security:
+  secret_key: "your-secret-key-change-this-in-production"
+  algorithm: "HS256"
+  access_token_expire_minutes: 30
+
+# Performance configuration
+performance:
+  max_concurrent_predictions: 5
+  prediction_timeout: 30  # seconds
+  model_warmup: true
+
+# Development settings
+development:
+  auto_reload: true
+  show_errors: true
+  debug_toolbar: false
+
+# Production settings (will override dev settings)
+production:
+  auto_reload: false
+  show_errors: false
+  debug_toolbar: false
+  log_level: "WARNING"

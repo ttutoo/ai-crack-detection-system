@@ -1,7 +1,8 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-*$py.class
+# Docker files đã có trong .dockerignore
+# Dockerfile
+# .dockerignore
+# docker-compose.yml
+# docker-compose.*.yml
 
 # C extensions
 *.so
@@ -50,6 +51,7 @@ coverage.xml
 *.py,cover
 .hypothesis/
 .pytest_cache/
+.coverage.*
 
 # Translations
 *.mo
@@ -86,6 +88,12 @@ ipython_config.py
 
 # pipenv
 Pipfile.lock
+
+# poetry
+poetry.lock
+
+# pdm
+.pdm.toml
 
 # PEP 582
 __pypackages__/
@@ -124,7 +132,14 @@ dmypy.json
 # Pyre type checker
 .pyre/
 
-# OS specific
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# Operating System Files
+# macOS
 .DS_Store
 .DS_Store?
 ._*
@@ -133,18 +148,52 @@ dmypy.json
 ehthumbs.db
 Thumbs.db
 
-# IDE
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# IDEs and editors
 .vscode/
 .idea/
 *.swp
 *.swo
 *~
+*.sublime-project
+*.sublime-workspace
 
-# Project specific
-uploads/
+# Project specific - ML and Computer Vision
+# Model files
 *.h5
 *.hdf5
-logs/
+*.pb
+*.pbtxt
+*.tflite
+*.onnx
+*.pkl
+*.joblib
+*.model
+*.weights
+*.ckpt
+*.index
+*.meta
+
+# Dataset and cache directories
+uploads/
+temp_uploads/
+cache/
+*.cache
+model_cache/
+
+# Log files (but keep log directories structure)
+*.log
+logs/*
+!logs/.gitkeep
+
+# Database files
 *.db
 *.sqlite
 *.sqlite3
@@ -152,3 +201,80 @@ logs/
 # Temporary files
 *.tmp
 *.temp
+*.bak
+*.backup
+
+# Configuration files that shouldn't be committed
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+config.local.yaml
+config.dev.yaml
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Documentation builds
+docs/_build/
+.readthedocs.yml
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.env/
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Node.js (if using frontend)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# TensorFlow/Keras specific
+tensorflow_hub_cache/
+keras_metadata.pb
+
+# PyTorch specific
+*.pth
+*.pt
+*.bin
+*.ckpt
+
+# OpenCV
+*.xml
+
+# MLflow
+mlruns/
+mlflow/
+
+# Weights & Biases
+wandb/
+
+# Comet ML
+comet/
+
+# TensorBoard
+runs/
+event_acc
+event_timed
+
+# Streamlit (if using)
+.streamlit/secrets.toml
+
+# FastAPI specific
+*.db-journal
+
+# Application specific cache and temp directories
+.cache/
+tmp/
+temp/
