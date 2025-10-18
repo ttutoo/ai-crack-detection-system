@@ -1,4 +1,4 @@
-# Road Crack Detection System
+# AI-Powered crack detection system
 
 A comprehensive road crack detection system using Convolutional Neural Networks (CNN) with FastAPI backend.
 
