@@ -372,27 +372,6 @@ docker run -e LOG_LEVEL=DEBUG road-crack-detection:latest
 
 ---
 
-## Contributing
-
-1. Fork the project
-2. Create feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to branch (`git push origin feature/AmazingFeature`)
-5. Create Pull Request
-
-### Development Workflow:
-- Use feature branches
-- Write tests for new features
-- Update documentation
-- Follow PEP 8 style guide
-
----
-
-## License
-
-Distributed under the MIT License. See `LICENSE` for more information.
-
----
 
 ## Acknowledgments
 
